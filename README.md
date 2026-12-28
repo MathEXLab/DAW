@@ -9,18 +9,10 @@
 
 # DAW: Dynamics-Aware Weighting for Deep Learning Forecasts of Chaotic Systems
 
-<!-- Decorative badges — edit the URLs/labels as needed -->
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.9-EE4C2C?logo=pytorch&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-[![arXiv](https://img.shields.io/badge/arXiv-2608.22277-b31b1b.svg)](https://arxiv.org/abs/2608.22277)
-<!-- Optional extras:
-![Conda](https://img.shields.io/badge/conda-342B029.svg?logo=anaconda&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=matplotlib&logoColor=white)
-![Code Style: black](https://img.shields.io/badge/code%20style-black-000000.svg)
--->
+[![Paper](https://img.shields.io/badge/paper-arXiv%202608.22277-blue)](https://arxiv.org/abs/2608.22277)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/MathEXLab/DAW/blob/main/LICENSE)
 
-*A data-centric, plug-and-play objective-reweighting framework that mitigates catastrophic error accumulation and topological degradation during long-term autoregressive rollouts of chaotic spatiotemporal systems.*
+*A training method for deep-learning forecasts of chaotic systems that weights each sample by its local dimension, which reduces the errors of long autoregressive rollouts.*
 
 </div>
 
