@@ -1,5 +1,12 @@
 <div align="center">
 
+<a href="https://www.mathexlab.com/software/#daw">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="DAW, a MathEXLab package" height="72">
+  </picture>
+</a>
+
 # DAW: Dynamics-Aware Weighting for Deep Learning Forecasts of Chaotic Systems
 
 <!-- Decorative badges — edit the URLs/labels as needed -->
